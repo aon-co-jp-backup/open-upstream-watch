@@ -3,7 +3,7 @@
 //! Output of aruaru-llm is machine text of low reliability and is always labelled as such.
 
 use anyhow::{bail, Result};
-use rust_json::{parse_secure, Limits};
+use rjson::{parse_secure, Limits};
 use serde_json::Value;
 use std::time::Duration;
 

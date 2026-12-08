@@ -19,8 +19,8 @@ regex = "1"
 chrono = { workspace = true }
 tracing = { workspace = true }
 lettre = { version = "0.11", default-features = false, features = ["smtp-transport", "builder", "rustls-tls"] }
-# external JSON (GitHub / search / LLM responses) is read with size / depth / duplicate-key limits (RS-JSON policy)
-rust-json = { path = "../../../RS-JSON" }
+# external JSON (GitHub / search / LLM responses) is read with size / depth / duplicate-key limits (RJSON policy)
+rjson = { path = "../../../RJSON" }
 
 [dev-dependencies]
 tempfile = { workspace = true }

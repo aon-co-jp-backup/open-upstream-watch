@@ -2,7 +2,7 @@
 
 use crate::version::{parse_tag, Version};
 use anyhow::{bail, Context, Result};
-use rust_json::{parse_secure, Limits};
+use rjson::{parse_secure, Limits};
 use serde_json::Value;
 use std::time::Duration;
 

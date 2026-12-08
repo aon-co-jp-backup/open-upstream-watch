@@ -1320,7 +1320,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "rust-json"
+name = "rjson"
 version = "0.1.0"
 dependencies = [
  "serde",
@@ -2086,7 +2086,7 @@ dependencies = [
  "lettre",
  "regex",
  "reqwest",
- "rust-json",
+ "rjson",
  "serde",
  "serde_json",
  "tempfile",
