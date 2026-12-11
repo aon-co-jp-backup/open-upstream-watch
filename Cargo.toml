@@ -12,7 +12,7 @@ repository = "https://github.com/aon-co-jp/open-upstream-watch"
 authors = ["石 塚 正 浩（MASAHIRO ISHIZUKA）"]
 
 [workspace.dependencies]
-anyhow = "1"
+anyhow = { package = "rstd-anyhow", git = "https://github.com/aon-co-jp/RStd" }  # rstd (1)
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "process", "fs", "net"] }
